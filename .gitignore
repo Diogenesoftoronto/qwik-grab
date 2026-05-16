@@ -1,0 +1,7 @@
+node_modules/
+lib/
+lib-types/
+demo-dist/
+*.tgz
+.DS_Store
+*.log
